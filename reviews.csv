@@ -1,0 +1,81 @@
+review_id,product_id,username,rating,review
+R001,P001,user1,3,Very satisfied with the purchase.
+R002,P002,user2,2,Highly recommended!
+R003,P003,user3,3,"Good quality, but delivery was late."
+R004,P004,user4,5,Not worth the price.
+R005,P005,user5,3,Not worth the price.
+R006,P006,user6,1,"Good quality, but delivery was late."
+R007,P007,user7,3,"Good quality, but delivery was late."
+R008,P008,user8,5,Excellent product!
+R009,P009,user9,2,Not worth the price.
+R010,P010,user10,5,Excellent product!
+R011,P011,user11,1,Excellent product!
+R012,P012,user12,1,"Good quality, but delivery was late."
+R013,P013,user13,2,Excellent product!
+R014,P014,user14,2,Highly recommended!
+R015,P015,user15,1,Not worth the price.
+R016,P016,user16,4,"Good quality, but delivery was late."
+R017,P017,user17,5,"Good quality, but delivery was late."
+R018,P018,user18,1,"Good quality, but delivery was late."
+R019,P019,user19,1,"Good quality, but delivery was late."
+R020,P020,user20,2,Very satisfied with the purchase.
+R021,P021,user21,1,Not worth the price.
+R022,P022,user22,4,"Good quality, but delivery was late."
+R023,P023,user23,2,Not worth the price.
+R024,P024,user24,1,"Good quality, but delivery was late."
+R025,P025,user25,4,Excellent product!
+R026,P026,user26,2,"Good quality, but delivery was late."
+R027,P027,user27,3,Excellent product!
+R028,P028,user28,4,Highly recommended!
+R029,P029,user29,2,Not worth the price.
+R030,P030,user30,5,Highly recommended!
+R031,P031,user31,4,Very satisfied with the purchase.
+R032,P032,user32,4,Not worth the price.
+R033,P033,user33,4,"Good quality, but delivery was late."
+R034,P034,user34,4,Not worth the price.
+R035,P035,user35,2,"Good quality, but delivery was late."
+R036,P036,user36,3,Highly recommended!
+R037,P037,user37,4,"Good quality, but delivery was late."
+R038,P038,user38,4,"Good quality, but delivery was late."
+R039,P039,user39,2,Not worth the price.
+R040,P040,user40,1,Highly recommended!
+R041,P041,user41,4,Very satisfied with the purchase.
+R042,P042,user42,5,Not worth the price.
+R043,P043,user43,5,Highly recommended!
+R044,P044,user44,4,Very satisfied with the purchase.
+R045,P045,user45,1,Not worth the price.
+R046,P046,user46,4,Excellent product!
+R047,P047,user47,2,"Good quality, but delivery was late."
+R048,P048,user48,5,Not worth the price.
+R049,P049,user49,4,Highly recommended!
+R050,P050,user50,5,Not worth the price.
+R051,P051,user51,1,Highly recommended!
+R052,P052,user52,2,Very satisfied with the purchase.
+R053,P053,user53,4,"Good quality, but delivery was late."
+R054,P054,user54,4,Not worth the price.
+R055,P055,user55,4,Very satisfied with the purchase.
+R056,P056,user56,3,Highly recommended!
+R057,P057,user57,5,Not worth the price.
+R058,P058,user58,5,Very satisfied with the purchase.
+R059,P059,user59,4,Highly recommended!
+R060,P060,user60,1,Not worth the price.
+R061,P061,user61,1,Very satisfied with the purchase.
+R062,P062,user62,5,"Good quality, but delivery was late."
+R063,P063,user63,4,Excellent product!
+R064,P064,user64,1,Highly recommended!
+R065,P065,user65,4,Not worth the price.
+R066,P066,user66,5,Very satisfied with the purchase.
+R067,P067,user67,1,"Good quality, but delivery was late."
+R068,P068,user68,5,Highly recommended!
+R069,P069,user69,3,Not worth the price.
+R070,P070,user70,1,Excellent product!
+R071,P071,user71,3,Highly recommended!
+R072,P072,user72,1,Not worth the price.
+R073,P073,user73,4,Very satisfied with the purchase.
+R074,P074,user74,1,Not worth the price.
+R075,P075,user75,4,Highly recommended!
+R076,P076,user76,3,"Good quality, but delivery was late."
+R077,P077,user77,3,Very satisfied with the purchase.
+R078,P078,user78,5,Very satisfied with the purchase.
+R079,P079,user79,4,Highly recommended!
+R080,P080,user80,5,Highly recommended!
